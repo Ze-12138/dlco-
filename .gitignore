@@ -1,0 +1,12 @@
+*.vvp
+*.vcd
+*.jou
+*.log
+*.bit
+*.mcs
+*.dcp
+.Xil/
+*.runs/
+*.cache/
+*.sim/
+__pycache__/
